@@ -87,6 +87,7 @@ The recommended scalings for the secondary and tertiary networks are `--ss_scali
   lincs_order             = 12
   lincs_iter              = 2
   ```
+- For most applications, a timestep of 20 fs (dt = 0.02) should be suitable. However, during the open-beta phase, we recommend using 10 fs (dt = 0.01) when testing the model to reduce the risk of unexpected numerical instabilities and simulation crashes.
 
 ## Reporting issues
 
